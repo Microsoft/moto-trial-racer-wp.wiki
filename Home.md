@@ -1,0 +1,1 @@
+Welcome to the moto-trial-racer-wp wiki!
