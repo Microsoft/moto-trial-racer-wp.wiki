@@ -26,6 +26,8 @@ If you are running the game on emulator, you need to enable the keyboard by pres
 
 The level editor can be launched from the main menu. In the level editor view new objects can be added by pressing the object buttons in top of the screen. After a new object is added, it can be dragged to any position. An active object can be also rotated by using two fingers. The starting point of the motorcycle can be adjusted by moving the motorcycle icon to the desired position. When the level is completed, it can be named and saved. The custom levels can be deleted by pressing and holding a level button in the level selecting view down for two seconds.
 
+![Level editor](https://github.com/nokia-developer/moto-trial-racer-wp/raw/master/doc/screenshots/xna_moto2.png)
+
 ## Sound effects
 
 All the sounds used in the application - except the music in the main menu - have been downloaded from [The Freesound Project](http://www.freesound.org The Freesound Project).
